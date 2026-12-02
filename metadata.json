@@ -1,0 +1,6 @@
+{
+  "name": "Smart To-Do List",
+  "description": "A modern, responsive Smart To-Do List web application with full CRUD operations, priority management, due dates, search, filters, and localStorage persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
